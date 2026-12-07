@@ -1,0 +1,140 @@
+{
+  "label": "linux-x64",
+  "meta": {
+    "label": "linux-x64",
+    "timestamp": "2026-12-07T03:11:24Z",
+    "warmup": 1,
+    "runs": 3,
+    "os": "Linux",
+    "arch": "x86_64",
+    "python": "3.12.16",
+    "cpu": "Intel(R) Xeon(R) 6975P-C",
+    "go": "go version go1.25.14 linux/amd64",
+    "node": "v22.23.5",
+    "hyperfine": "hyperfine 1.18.0"
+  },
+  "warmup": 1,
+  "runs": 3,
+  "results": [
+    {
+      "corpus": "medium",
+      "command": "/home/runner/work/mdmend/mdmend/mdmend lint /home/runner/work/mdmend/mdmend/testdata --quiet --exit-zero",
+      "mean_ms": 2.87,
+      "stddev_ms": 0.06,
+      "min_ms": 2.8,
+      "max_ms": 2.93
+    },
+    {
+      "corpus": "medium",
+      "command": "/home/runner/work/mdmend/mdmend/mdmend fix /home/runner/work/mdmend/mdmend/testdata --dry-run --quiet --exit-zero",
+      "mean_ms": 6.02,
+      "stddev_ms": 0.19,
+      "min_ms": 5.8,
+      "max_ms": 6.13
+    },
+    {
+      "corpus": "medium",
+      "command": "npx --yes markdownlint-cli2 /home/runner/work/mdmend/mdmend/testdata/**/*.md",
+      "mean_ms": 536.94,
+      "stddev_ms": 7.55,
+      "min_ms": 530.24,
+      "max_ms": 545.12
+    },
+    {
+      "corpus": "medium",
+      "command": "rumdl check /home/runner/work/mdmend/mdmend/testdata",
+      "mean_ms": 6.02,
+      "stddev_ms": 0.27,
+      "min_ms": 5.73,
+      "max_ms": 6.26
+    },
+    {
+      "corpus": "medium",
+      "command": "pymarkdown scan /home/runner/work/mdmend/mdmend/testdata",
+      "mean_ms": 168.09,
+      "stddev_ms": 0.66,
+      "min_ms": 167.36,
+      "max_ms": 168.66
+    },
+    {
+      "corpus": "small",
+      "command": "/home/runner/work/mdmend/mdmend/mdmend lint /home/runner/work/mdmend/mdmend/testdata/corpus --quiet --exit-zero",
+      "mean_ms": 2.51,
+      "stddev_ms": 0.03,
+      "min_ms": 2.49,
+      "max_ms": 2.54
+    },
+    {
+      "corpus": "small",
+      "command": "/home/runner/work/mdmend/mdmend/mdmend fix /home/runner/work/mdmend/mdmend/testdata/corpus --dry-run --quiet --exit-zero",
+      "mean_ms": 2.79,
+      "stddev_ms": 0.04,
+      "min_ms": 2.75,
+      "max_ms": 2.84
+    },
+    {
+      "corpus": "small",
+      "command": "npx --yes markdownlint-cli2 /home/runner/work/mdmend/mdmend/testdata/corpus/**/*.md",
+      "mean_ms": 476.06,
+      "stddev_ms": 2.88,
+      "min_ms": 473.5,
+      "max_ms": 479.18
+    },
+    {
+      "corpus": "small",
+      "command": "rumdl check /home/runner/work/mdmend/mdmend/testdata/corpus",
+      "mean_ms": 5.77,
+      "stddev_ms": 0.51,
+      "min_ms": 5.22,
+      "max_ms": 6.24
+    },
+    {
+      "corpus": "small",
+      "command": "pymarkdown scan /home/runner/work/mdmend/mdmend/testdata/corpus",
+      "mean_ms": 178.51,
+      "stddev_ms": 0.5,
+      "min_ms": 178.01,
+      "max_ms": 179.0
+    },
+    {
+      "corpus": "stress",
+      "command": "/home/runner/work/mdmend/mdmend/mdmend lint /home/runner/work/mdmend/mdmend/testdata/benchmark/stress --quiet --exit-zero",
+      "mean_ms": 2.45,
+      "stddev_ms": 0.13,
+      "min_ms": 2.32,
+      "max_ms": 2.59
+    },
+    {
+      "corpus": "stress",
+      "command": "/home/runner/work/mdmend/mdmend/mdmend fix /home/runner/work/mdmend/mdmend/testdata/benchmark/stress --dry-run --quiet --exit-zero",
+      "mean_ms": 2.4,
+      "stddev_ms": 0.05,
+      "min_ms": 2.34,
+      "max_ms": 2.43
+    },
+    {
+      "corpus": "stress",
+      "command": "npx --yes markdownlint-cli2 /home/runner/work/mdmend/mdmend/testdata/benchmark/stress/**/*.md",
+      "mean_ms": 467.35,
+      "stddev_ms": 1.05,
+      "min_ms": 466.71,
+      "max_ms": 468.55
+    },
+    {
+      "corpus": "stress",
+      "command": "rumdl check /home/runner/work/mdmend/mdmend/testdata/benchmark/stress",
+      "mean_ms": 5.34,
+      "stddev_ms": 0.2,
+      "min_ms": 5.14,
+      "max_ms": 5.54
+    },
+    {
+      "corpus": "stress",
+      "command": "pymarkdown scan /home/runner/work/mdmend/mdmend/testdata/benchmark/stress",
+      "mean_ms": 167.0,
+      "stddev_ms": 0.78,
+      "min_ms": 166.41,
+      "max_ms": 167.89
+    }
+  ]
+}
