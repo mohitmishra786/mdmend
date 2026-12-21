@@ -1,0 +1,565 @@
+{
+  "timestamp": "2026-12-21T03:17:41Z",
+  "runners": [
+    {
+      "label": "linux-22.04-x64",
+      "meta": {
+        "label": "linux-22.04-x64",
+        "timestamp": "2026-12-21T03:09:57Z",
+        "warmup": 1,
+        "runs": 3,
+        "os": "Linux",
+        "arch": "x86_64",
+        "python": "3.12.16",
+        "cpu": "AMD EPYC 9V45 96-Core Processor",
+        "go": "go version go1.25.14 linux/amd64",
+        "node": "v22.24.0",
+        "hyperfine": "hyperfine 1.12.0"
+      },
+      "warmup": 1,
+      "runs": 3,
+      "results": [
+        {
+          "corpus": "medium",
+          "command": "/home/runner/work/mdmend/mdmend/mdmend lint /home/runner/work/mdmend/mdmend/testdata --quiet --exit-zero",
+          "mean_ms": 1.94,
+          "stddev_ms": 0.06,
+          "min_ms": 1.88,
+          "max_ms": 1.99
+        },
+        {
+          "corpus": "medium",
+          "command": "/home/runner/work/mdmend/mdmend/mdmend fix /home/runner/work/mdmend/mdmend/testdata --dry-run --quiet --exit-zero",
+          "mean_ms": 4.29,
+          "stddev_ms": 0.15,
+          "min_ms": 4.17,
+          "max_ms": 4.47
+        },
+        {
+          "corpus": "medium",
+          "command": "npx --yes markdownlint-cli2 /home/runner/work/mdmend/mdmend/testdata/**/*.md",
+          "mean_ms": 447.73,
+          "stddev_ms": 7.97,
+          "min_ms": 440.36,
+          "max_ms": 456.2
+        },
+        {
+          "corpus": "medium",
+          "command": "rumdl check /home/runner/work/mdmend/mdmend/testdata",
+          "mean_ms": 5.44,
+          "stddev_ms": 0.28,
+          "min_ms": 5.16,
+          "max_ms": 5.73
+        },
+        {
+          "corpus": "medium",
+          "command": "pymarkdown scan /home/runner/work/mdmend/mdmend/testdata",
+          "mean_ms": 146.11,
+          "stddev_ms": 3.31,
+          "min_ms": 143.7,
+          "max_ms": 149.89
+        },
+        {
+          "corpus": "small",
+          "command": "/home/runner/work/mdmend/mdmend/mdmend lint /home/runner/work/mdmend/mdmend/testdata/corpus --quiet --exit-zero",
+          "mean_ms": 2.06,
+          "stddev_ms": 0.05,
+          "min_ms": 2.03,
+          "max_ms": 2.12
+        },
+        {
+          "corpus": "small",
+          "command": "/home/runner/work/mdmend/mdmend/mdmend fix /home/runner/work/mdmend/mdmend/testdata/corpus --dry-run --quiet --exit-zero",
+          "mean_ms": 1.99,
+          "stddev_ms": 0.03,
+          "min_ms": 1.96,
+          "max_ms": 2.02
+        },
+        {
+          "corpus": "small",
+          "command": "npx --yes markdownlint-cli2 /home/runner/work/mdmend/mdmend/testdata/corpus/**/*.md",
+          "mean_ms": 414.02,
+          "stddev_ms": 11.25,
+          "min_ms": 401.58,
+          "max_ms": 423.49
+        },
+        {
+          "corpus": "small",
+          "command": "rumdl check /home/runner/work/mdmend/mdmend/testdata/corpus",
+          "mean_ms": 5.25,
+          "stddev_ms": 0.48,
+          "min_ms": 4.8,
+          "max_ms": 5.75
+        },
+        {
+          "corpus": "small",
+          "command": "pymarkdown scan /home/runner/work/mdmend/mdmend/testdata/corpus",
+          "mean_ms": 170.28,
+          "stddev_ms": 4.28,
+          "min_ms": 165.43,
+          "max_ms": 173.54
+        },
+        {
+          "corpus": "stress",
+          "command": "/home/runner/work/mdmend/mdmend/mdmend lint /home/runner/work/mdmend/mdmend/testdata/benchmark/stress --quiet --exit-zero",
+          "mean_ms": 1.66,
+          "stddev_ms": 0.04,
+          "min_ms": 1.63,
+          "max_ms": 1.7
+        },
+        {
+          "corpus": "stress",
+          "command": "/home/runner/work/mdmend/mdmend/mdmend fix /home/runner/work/mdmend/mdmend/testdata/benchmark/stress --dry-run --quiet --exit-zero",
+          "mean_ms": 1.62,
+          "stddev_ms": 0.06,
+          "min_ms": 1.56,
+          "max_ms": 1.67
+        },
+        {
+          "corpus": "stress",
+          "command": "npx --yes markdownlint-cli2 /home/runner/work/mdmend/mdmend/testdata/benchmark/stress/**/*.md",
+          "mean_ms": 379.3,
+          "stddev_ms": 2.73,
+          "min_ms": 376.65,
+          "max_ms": 382.1
+        },
+        {
+          "corpus": "stress",
+          "command": "rumdl check /home/runner/work/mdmend/mdmend/testdata/benchmark/stress",
+          "mean_ms": 4.29,
+          "stddev_ms": 0.16,
+          "min_ms": 4.17,
+          "max_ms": 4.47
+        },
+        {
+          "corpus": "stress",
+          "command": "pymarkdown scan /home/runner/work/mdmend/mdmend/testdata/benchmark/stress",
+          "mean_ms": 146.07,
+          "stddev_ms": 2.22,
+          "min_ms": 144.06,
+          "max_ms": 148.45
+        }
+      ]
+    },
+    {
+      "label": "linux-arm64",
+      "meta": {
+        "label": "linux-arm64",
+        "timestamp": "2026-12-21T03:11:42Z",
+        "warmup": 1,
+        "runs": 3,
+        "os": "Linux",
+        "arch": "aarch64",
+        "python": "3.12.16",
+        "cpu": "",
+        "go": "go version go1.25.14 linux/arm64",
+        "node": "v22.24.0",
+        "hyperfine": "hyperfine 1.18.0"
+      },
+      "warmup": 1,
+      "runs": 3,
+      "results": [
+        {
+          "corpus": "medium",
+          "command": "/home/runner/work/mdmend/mdmend/mdmend lint /home/runner/work/mdmend/mdmend/testdata --quiet --exit-zero",
+          "mean_ms": 3.37,
+          "stddev_ms": 0.03,
+          "min_ms": 3.33,
+          "max_ms": 3.39
+        },
+        {
+          "corpus": "medium",
+          "command": "/home/runner/work/mdmend/mdmend/mdmend fix /home/runner/work/mdmend/mdmend/testdata --dry-run --quiet --exit-zero",
+          "mean_ms": 7.07,
+          "stddev_ms": 0.06,
+          "min_ms": 7.01,
+          "max_ms": 7.12
+        },
+        {
+          "corpus": "medium",
+          "command": "npx --yes markdownlint-cli2 /home/runner/work/mdmend/mdmend/testdata/**/*.md",
+          "mean_ms": 698.11,
+          "stddev_ms": 7.92,
+          "min_ms": 691.77,
+          "max_ms": 706.99
+        },
+        {
+          "corpus": "medium",
+          "command": "rumdl check /home/runner/work/mdmend/mdmend/testdata",
+          "mean_ms": 8.43,
+          "stddev_ms": 0.15,
+          "min_ms": 8.28,
+          "max_ms": 8.59
+        },
+        {
+          "corpus": "medium",
+          "command": "pymarkdown scan /home/runner/work/mdmend/mdmend/testdata",
+          "mean_ms": 187.15,
+          "stddev_ms": 1.55,
+          "min_ms": 185.91,
+          "max_ms": 188.89
+        },
+        {
+          "corpus": "small",
+          "command": "/home/runner/work/mdmend/mdmend/mdmend lint /home/runner/work/mdmend/mdmend/testdata/corpus --quiet --exit-zero",
+          "mean_ms": 2.88,
+          "stddev_ms": 0.05,
+          "min_ms": 2.84,
+          "max_ms": 2.94
+        },
+        {
+          "corpus": "small",
+          "command": "/home/runner/work/mdmend/mdmend/mdmend fix /home/runner/work/mdmend/mdmend/testdata/corpus --dry-run --quiet --exit-zero",
+          "mean_ms": 3.25,
+          "stddev_ms": 0.04,
+          "min_ms": 3.22,
+          "max_ms": 3.29
+        },
+        {
+          "corpus": "small",
+          "command": "npx --yes markdownlint-cli2 /home/runner/work/mdmend/mdmend/testdata/corpus/**/*.md",
+          "mean_ms": 616.12,
+          "stddev_ms": 13.11,
+          "min_ms": 601.33,
+          "max_ms": 626.28
+        },
+        {
+          "corpus": "small",
+          "command": "rumdl check /home/runner/work/mdmend/mdmend/testdata/corpus",
+          "mean_ms": 6.84,
+          "stddev_ms": 0.2,
+          "min_ms": 6.71,
+          "max_ms": 7.07
+        },
+        {
+          "corpus": "small",
+          "command": "pymarkdown scan /home/runner/work/mdmend/mdmend/testdata/corpus",
+          "mean_ms": 204.44,
+          "stddev_ms": 0.8,
+          "min_ms": 203.78,
+          "max_ms": 205.33
+        },
+        {
+          "corpus": "stress",
+          "command": "/home/runner/work/mdmend/mdmend/mdmend lint /home/runner/work/mdmend/mdmend/testdata/benchmark/stress --quiet --exit-zero",
+          "mean_ms": 2.88,
+          "stddev_ms": 0.06,
+          "min_ms": 2.81,
+          "max_ms": 2.92
+        },
+        {
+          "corpus": "stress",
+          "command": "/home/runner/work/mdmend/mdmend/mdmend fix /home/runner/work/mdmend/mdmend/testdata/benchmark/stress --dry-run --quiet --exit-zero",
+          "mean_ms": 2.82,
+          "stddev_ms": 0.05,
+          "min_ms": 2.77,
+          "max_ms": 2.87
+        },
+        {
+          "corpus": "stress",
+          "command": "npx --yes markdownlint-cli2 /home/runner/work/mdmend/mdmend/testdata/benchmark/stress/**/*.md",
+          "mean_ms": 605.64,
+          "stddev_ms": 6.17,
+          "min_ms": 599.16,
+          "max_ms": 611.46
+        },
+        {
+          "corpus": "stress",
+          "command": "rumdl check /home/runner/work/mdmend/mdmend/testdata/benchmark/stress",
+          "mean_ms": 6.64,
+          "stddev_ms": 0.3,
+          "min_ms": 6.33,
+          "max_ms": 6.93
+        },
+        {
+          "corpus": "stress",
+          "command": "pymarkdown scan /home/runner/work/mdmend/mdmend/testdata/benchmark/stress",
+          "mean_ms": 189.07,
+          "stddev_ms": 1.84,
+          "min_ms": 187.01,
+          "max_ms": 190.55
+        }
+      ]
+    },
+    {
+      "label": "linux-x64",
+      "meta": {
+        "label": "linux-x64",
+        "timestamp": "2026-12-21T03:11:24Z",
+        "warmup": 1,
+        "runs": 3,
+        "os": "Linux",
+        "arch": "x86_64",
+        "python": "3.12.16",
+        "cpu": "Intel(R) Xeon(R) 6975P-C",
+        "go": "go version go1.25.14 linux/amd64",
+        "node": "v22.23.5",
+        "hyperfine": "hyperfine 1.18.0"
+      },
+      "warmup": 1,
+      "runs": 3,
+      "results": [
+        {
+          "corpus": "medium",
+          "command": "/home/runner/work/mdmend/mdmend/mdmend lint /home/runner/work/mdmend/mdmend/testdata --quiet --exit-zero",
+          "mean_ms": 2.82,
+          "stddev_ms": 0.21,
+          "min_ms": 2.65,
+          "max_ms": 3.06
+        },
+        {
+          "corpus": "medium",
+          "command": "/home/runner/work/mdmend/mdmend/mdmend fix /home/runner/work/mdmend/mdmend/testdata --dry-run --quiet --exit-zero",
+          "mean_ms": 6.13,
+          "stddev_ms": 0.14,
+          "min_ms": 6.0,
+          "max_ms": 6.28
+        },
+        {
+          "corpus": "medium",
+          "command": "npx --yes markdownlint-cli2 /home/runner/work/mdmend/mdmend/testdata/**/*.md",
+          "mean_ms": 532.94,
+          "stddev_ms": 2.98,
+          "min_ms": 529.5,
+          "max_ms": 534.79
+        },
+        {
+          "corpus": "medium",
+          "command": "rumdl check /home/runner/work/mdmend/mdmend/testdata",
+          "mean_ms": 6.76,
+          "stddev_ms": 0.12,
+          "min_ms": 6.65,
+          "max_ms": 6.88
+        },
+        {
+          "corpus": "medium",
+          "command": "pymarkdown scan /home/runner/work/mdmend/mdmend/testdata",
+          "mean_ms": 165.61,
+          "stddev_ms": 0.29,
+          "min_ms": 165.28,
+          "max_ms": 165.83
+        },
+        {
+          "corpus": "small",
+          "command": "/home/runner/work/mdmend/mdmend/mdmend lint /home/runner/work/mdmend/mdmend/testdata/corpus --quiet --exit-zero",
+          "mean_ms": 2.55,
+          "stddev_ms": 0.11,
+          "min_ms": 2.47,
+          "max_ms": 2.67
+        },
+        {
+          "corpus": "small",
+          "command": "/home/runner/work/mdmend/mdmend/mdmend fix /home/runner/work/mdmend/mdmend/testdata/corpus --dry-run --quiet --exit-zero",
+          "mean_ms": 2.72,
+          "stddev_ms": 0.06,
+          "min_ms": 2.65,
+          "max_ms": 2.77
+        },
+        {
+          "corpus": "small",
+          "command": "npx --yes markdownlint-cli2 /home/runner/work/mdmend/mdmend/testdata/corpus/**/*.md",
+          "mean_ms": 477.78,
+          "stddev_ms": 5.68,
+          "min_ms": 471.65,
+          "max_ms": 482.86
+        },
+        {
+          "corpus": "small",
+          "command": "rumdl check /home/runner/work/mdmend/mdmend/testdata/corpus",
+          "mean_ms": 5.57,
+          "stddev_ms": 0.38,
+          "min_ms": 5.15,
+          "max_ms": 5.87
+        },
+        {
+          "corpus": "small",
+          "command": "pymarkdown scan /home/runner/work/mdmend/mdmend/testdata/corpus",
+          "mean_ms": 175.76,
+          "stddev_ms": 1.08,
+          "min_ms": 174.53,
+          "max_ms": 176.55
+        },
+        {
+          "corpus": "stress",
+          "command": "/home/runner/work/mdmend/mdmend/mdmend lint /home/runner/work/mdmend/mdmend/testdata/benchmark/stress --quiet --exit-zero",
+          "mean_ms": 2.52,
+          "stddev_ms": 0.1,
+          "min_ms": 2.43,
+          "max_ms": 2.63
+        },
+        {
+          "corpus": "stress",
+          "command": "/home/runner/work/mdmend/mdmend/mdmend fix /home/runner/work/mdmend/mdmend/testdata/benchmark/stress --dry-run --quiet --exit-zero",
+          "mean_ms": 2.29,
+          "stddev_ms": 0.07,
+          "min_ms": 2.21,
+          "max_ms": 2.34
+        },
+        {
+          "corpus": "stress",
+          "command": "npx --yes markdownlint-cli2 /home/runner/work/mdmend/mdmend/testdata/benchmark/stress/**/*.md",
+          "mean_ms": 453.61,
+          "stddev_ms": 4.63,
+          "min_ms": 448.54,
+          "max_ms": 457.62
+        },
+        {
+          "corpus": "stress",
+          "command": "rumdl check /home/runner/work/mdmend/mdmend/testdata/benchmark/stress",
+          "mean_ms": 5.21,
+          "stddev_ms": 0.15,
+          "min_ms": 5.05,
+          "max_ms": 5.34
+        },
+        {
+          "corpus": "stress",
+          "command": "pymarkdown scan /home/runner/work/mdmend/mdmend/testdata/benchmark/stress",
+          "mean_ms": 168.78,
+          "stddev_ms": 1.69,
+          "min_ms": 166.83,
+          "max_ms": 169.93
+        }
+      ]
+    },
+    {
+      "label": "macos-arm64",
+      "meta": {
+        "label": "macos-arm64",
+        "timestamp": "2026-12-21T03:13:45Z",
+        "warmup": 1,
+        "runs": 3,
+        "os": "Darwin",
+        "arch": "arm64",
+        "python": "3.12.10",
+        "cpu": "Apple M1 (Virtual)",
+        "go": "go version go1.25.14 darwin/arm64",
+        "node": "v22.24.0",
+        "hyperfine": "hyperfine 2.0.0"
+      },
+      "warmup": 1,
+      "runs": 3,
+      "results": [
+        {
+          "corpus": "medium",
+          "command": "/Users/runner/work/mdmend/mdmend/mdmend lint /Users/runner/work/mdmend/mdmend/testdata --quiet --exit-zero",
+          "mean_ms": 0,
+          "stddev_ms": 0,
+          "min_ms": 0,
+          "max_ms": 0
+        },
+        {
+          "corpus": "medium",
+          "command": "/Users/runner/work/mdmend/mdmend/mdmend fix /Users/runner/work/mdmend/mdmend/testdata --dry-run --quiet --exit-zero",
+          "mean_ms": 0,
+          "stddev_ms": 0,
+          "min_ms": 0,
+          "max_ms": 0
+        },
+        {
+          "corpus": "medium",
+          "command": "npx --yes markdownlint-cli2 /Users/runner/work/mdmend/mdmend/testdata/**/*.md",
+          "mean_ms": 0,
+          "stddev_ms": 0,
+          "min_ms": 0,
+          "max_ms": 0
+        },
+        {
+          "corpus": "medium",
+          "command": "rumdl check /Users/runner/work/mdmend/mdmend/testdata",
+          "mean_ms": 0,
+          "stddev_ms": 0,
+          "min_ms": 0,
+          "max_ms": 0
+        },
+        {
+          "corpus": "medium",
+          "command": "pymarkdown scan /Users/runner/work/mdmend/mdmend/testdata",
+          "mean_ms": 0,
+          "stddev_ms": 0,
+          "min_ms": 0,
+          "max_ms": 0
+        },
+        {
+          "corpus": "small",
+          "command": "/Users/runner/work/mdmend/mdmend/mdmend lint /Users/runner/work/mdmend/mdmend/testdata/corpus --quiet --exit-zero",
+          "mean_ms": 0,
+          "stddev_ms": 0,
+          "min_ms": 0,
+          "max_ms": 0
+        },
+        {
+          "corpus": "small",
+          "command": "/Users/runner/work/mdmend/mdmend/mdmend fix /Users/runner/work/mdmend/mdmend/testdata/corpus --dry-run --quiet --exit-zero",
+          "mean_ms": 0,
+          "stddev_ms": 0,
+          "min_ms": 0,
+          "max_ms": 0
+        },
+        {
+          "corpus": "small",
+          "command": "npx --yes markdownlint-cli2 /Users/runner/work/mdmend/mdmend/testdata/corpus/**/*.md",
+          "mean_ms": 0,
+          "stddev_ms": 0,
+          "min_ms": 0,
+          "max_ms": 0
+        },
+        {
+          "corpus": "small",
+          "command": "rumdl check /Users/runner/work/mdmend/mdmend/testdata/corpus",
+          "mean_ms": 0,
+          "stddev_ms": 0,
+          "min_ms": 0,
+          "max_ms": 0
+        },
+        {
+          "corpus": "small",
+          "command": "pymarkdown scan /Users/runner/work/mdmend/mdmend/testdata/corpus",
+          "mean_ms": 0,
+          "stddev_ms": 0,
+          "min_ms": 0,
+          "max_ms": 0
+        },
+        {
+          "corpus": "stress",
+          "command": "/Users/runner/work/mdmend/mdmend/mdmend lint /Users/runner/work/mdmend/mdmend/testdata/benchmark/stress --quiet --exit-zero",
+          "mean_ms": 0,
+          "stddev_ms": 0,
+          "min_ms": 0,
+          "max_ms": 0
+        },
+        {
+          "corpus": "stress",
+          "command": "/Users/runner/work/mdmend/mdmend/mdmend fix /Users/runner/work/mdmend/mdmend/testdata/benchmark/stress --dry-run --quiet --exit-zero",
+          "mean_ms": 0,
+          "stddev_ms": 0,
+          "min_ms": 0,
+          "max_ms": 0
+        },
+        {
+          "corpus": "stress",
+          "command": "npx --yes markdownlint-cli2 /Users/runner/work/mdmend/mdmend/testdata/benchmark/stress/**/*.md",
+          "mean_ms": 0,
+          "stddev_ms": 0,
+          "min_ms": 0,
+          "max_ms": 0
+        },
+        {
+          "corpus": "stress",
+          "command": "rumdl check /Users/runner/work/mdmend/mdmend/testdata/benchmark/stress",
+          "mean_ms": 0,
+          "stddev_ms": 0,
+          "min_ms": 0,
+          "max_ms": 0
+        },
+        {
+          "corpus": "stress",
+          "command": "pymarkdown scan /Users/runner/work/mdmend/mdmend/testdata/benchmark/stress",
+          "mean_ms": 0,
+          "stddev_ms": 0,
+          "min_ms": 0,
+          "max_ms": 0
+        }
+      ]
+    }
+  ]
+}
